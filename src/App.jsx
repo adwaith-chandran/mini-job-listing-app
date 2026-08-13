@@ -4,7 +4,7 @@ import Hero from './components/Hero';
 import CategoryFilters from './components/CategoryFilters';
 import JobList from './components/JobList';
 import JobModal from './components/JobModal';
-import { MOCK_JOBS } from './data/jobsData';
+import { MOCK_JOBS } from "./Data/jobsData";
 import './App.css'; // Single central stylesheet
 
 export default function App() {
